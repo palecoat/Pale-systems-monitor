@@ -1,0 +1,14 @@
+E:\Projects\Apps\Pale systems monitor\target\release\build\thiserror/12663c506840d9b5\out\thiserror-12663c506840d9b5.d: C:\Users\win10\.cargo\registry\src\index.crates.io-1949cf8c6b5b557f\thiserror-2.0.27\src\lib.rs C:\Users\win10\.cargo\registry\src\index.crates.io-1949cf8c6b5b557f\thiserror-2.0.27\src\aserror.rs C:\Users\win10\.cargo\registry\src\index.crates.io-1949cf8c6b5b557f\thiserror-2.0.27\src\display.rs C:\Users\win10\.cargo\registry\src\index.crates.io-1949cf8c6b5b557f\thiserror-2.0.27\src\var.rs C:\Users\win10\.cargo\registry\src\index.crates.io-1949cf8c6b5b557f\thiserror-2.0.27\src\private.rs E:\Projects\Apps\Pale\ systems\ monitor\target\release\build\thiserror/44fab95bf661d709\out/private.rs
+
+E:\Projects\Apps\Pale systems monitor\target\release\build\thiserror/12663c506840d9b5\out\libthiserror-12663c506840d9b5.rlib: C:\Users\win10\.cargo\registry\src\index.crates.io-1949cf8c6b5b557f\thiserror-2.0.27\src\lib.rs C:\Users\win10\.cargo\registry\src\index.crates.io-1949cf8c6b5b557f\thiserror-2.0.27\src\aserror.rs C:\Users\win10\.cargo\registry\src\index.crates.io-1949cf8c6b5b557f\thiserror-2.0.27\src\display.rs C:\Users\win10\.cargo\registry\src\index.crates.io-1949cf8c6b5b557f\thiserror-2.0.27\src\var.rs C:\Users\win10\.cargo\registry\src\index.crates.io-1949cf8c6b5b557f\thiserror-2.0.27\src\private.rs E:\Projects\Apps\Pale\ systems\ monitor\target\release\build\thiserror/44fab95bf661d709\out/private.rs
+
+E:\Projects\Apps\Pale systems monitor\target\release\build\thiserror/12663c506840d9b5\out\libthiserror-12663c506840d9b5.rmeta: C:\Users\win10\.cargo\registry\src\index.crates.io-1949cf8c6b5b557f\thiserror-2.0.27\src\lib.rs C:\Users\win10\.cargo\registry\src\index.crates.io-1949cf8c6b5b557f\thiserror-2.0.27\src\aserror.rs C:\Users\win10\.cargo\registry\src\index.crates.io-1949cf8c6b5b557f\thiserror-2.0.27\src\display.rs C:\Users\win10\.cargo\registry\src\index.crates.io-1949cf8c6b5b557f\thiserror-2.0.27\src\var.rs C:\Users\win10\.cargo\registry\src\index.crates.io-1949cf8c6b5b557f\thiserror-2.0.27\src\private.rs E:\Projects\Apps\Pale\ systems\ monitor\target\release\build\thiserror/44fab95bf661d709\out/private.rs
+
+C:\Users\win10\.cargo\registry\src\index.crates.io-1949cf8c6b5b557f\thiserror-2.0.27\src\lib.rs:
+C:\Users\win10\.cargo\registry\src\index.crates.io-1949cf8c6b5b557f\thiserror-2.0.27\src\aserror.rs:
+C:\Users\win10\.cargo\registry\src\index.crates.io-1949cf8c6b5b557f\thiserror-2.0.27\src\display.rs:
+C:\Users\win10\.cargo\registry\src\index.crates.io-1949cf8c6b5b557f\thiserror-2.0.27\src\var.rs:
+C:\Users\win10\.cargo\registry\src\index.crates.io-1949cf8c6b5b557f\thiserror-2.0.27\src\private.rs:
+E:\Projects\Apps\Pale\ systems\ monitor\target\release\build\thiserror/44fab95bf661d709\out/private.rs:
+
+# env-dep:OUT_DIR=E:\\Projects\\Apps\\Pale systems monitor\\target\\release\\build\\thiserror/44fab95bf661d709\\out

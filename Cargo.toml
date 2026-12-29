@@ -1,0 +1,24 @@
+[package]
+name = "pale-sys-monitor"
+version = "0.1.0"
+edition = "2024"
+description = "Pale — a quiet system monitor"
+
+[dependencies]
+eframe = { version = "0.38", default-features = false, features = ["glow", "default_fonts"] }
+egui = "0.38"
+sysinfo = { version = "0.39", default-features = false, features = ["system", "component"] }
+
+[target.'cfg(windows)'.dependencies]
+windows = { version = "0.62", features = ["Win32_System_Performance", "Win32_Foundation"] }
+windows-core = "0.62"
+
+[dev-dependencies]
+egui_kittest = "0.38"
+
+[profile.release]
+opt-level = 3
+debug = false
+lto = true
+codegen-units = 1
+panic = "unwind"

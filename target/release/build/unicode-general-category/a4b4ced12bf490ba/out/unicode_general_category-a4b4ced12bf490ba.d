@@ -1,0 +1,12 @@
+E:\Projects\Apps\Pale systems monitor\target\release\build\unicode-general-category/a4b4ced12bf490ba\out\unicode_general_category-a4b4ced12bf490ba.d: C:\Users\win10\.cargo\registry\src\index.crates.io-1949cf8c6b5b557f\unicode-general-category-1.1.0\src\lib.rs C:\Users\win10\.cargo\registry\src\index.crates.io-1949cf8c6b5b557f\unicode-general-category-1.1.0\src\category.rs C:\Users\win10\.cargo\registry\src\index.crates.io-1949cf8c6b5b557f\unicode-general-category-1.1.0\src\tables.rs E:\Projects\Apps\Pale\ systems\ monitor\target\release\build\unicode-general-category/184cfb33c444200d\out/category.rs
+
+E:\Projects\Apps\Pale systems monitor\target\release\build\unicode-general-category/a4b4ced12bf490ba\out\libunicode_general_category-a4b4ced12bf490ba.rlib: C:\Users\win10\.cargo\registry\src\index.crates.io-1949cf8c6b5b557f\unicode-general-category-1.1.0\src\lib.rs C:\Users\win10\.cargo\registry\src\index.crates.io-1949cf8c6b5b557f\unicode-general-category-1.1.0\src\category.rs C:\Users\win10\.cargo\registry\src\index.crates.io-1949cf8c6b5b557f\unicode-general-category-1.1.0\src\tables.rs E:\Projects\Apps\Pale\ systems\ monitor\target\release\build\unicode-general-category/184cfb33c444200d\out/category.rs
+
+E:\Projects\Apps\Pale systems monitor\target\release\build\unicode-general-category/a4b4ced12bf490ba\out\libunicode_general_category-a4b4ced12bf490ba.rmeta: C:\Users\win10\.cargo\registry\src\index.crates.io-1949cf8c6b5b557f\unicode-general-category-1.1.0\src\lib.rs C:\Users\win10\.cargo\registry\src\index.crates.io-1949cf8c6b5b557f\unicode-general-category-1.1.0\src\category.rs C:\Users\win10\.cargo\registry\src\index.crates.io-1949cf8c6b5b557f\unicode-general-category-1.1.0\src\tables.rs E:\Projects\Apps\Pale\ systems\ monitor\target\release\build\unicode-general-category/184cfb33c444200d\out/category.rs
+
+C:\Users\win10\.cargo\registry\src\index.crates.io-1949cf8c6b5b557f\unicode-general-category-1.1.0\src\lib.rs:
+C:\Users\win10\.cargo\registry\src\index.crates.io-1949cf8c6b5b557f\unicode-general-category-1.1.0\src\category.rs:
+C:\Users\win10\.cargo\registry\src\index.crates.io-1949cf8c6b5b557f\unicode-general-category-1.1.0\src\tables.rs:
+E:\Projects\Apps\Pale\ systems\ monitor\target\release\build\unicode-general-category/184cfb33c444200d\out/category.rs:
+
+# env-dep:OUT_DIR=E:\\Projects\\Apps\\Pale systems monitor\\target\\release\\build\\unicode-general-category/184cfb33c444200d\\out

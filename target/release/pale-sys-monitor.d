@@ -1,0 +1,1 @@
+E:\Projects\Apps\Pale\ systems\ monitor\target\release\pale-sys-monitor.exe: E:\Projects\Apps\Pale\ systems\ monitor\src\gpu.rs E:\Projects\Apps\Pale\ systems\ monitor\src\main.rs E:\Projects\Apps\Pale\ systems\ monitor\src\services.rs
